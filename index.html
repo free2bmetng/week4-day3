@@ -5,9 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="app.js" defer></script>
   </head>
   <body class="p-4">
-    <header class="flex justify-between items-center">
+    <header
+      class="flex justify-between items-center text-xs md:text-1xl lg:text-2xl"
+    >
       <div>
         <h1>logo</h1>
       </div>
@@ -20,30 +23,61 @@
       </nav>
     </header>
     <main class="flex flex-col items-center">
-      <section>
-        <h1 id="label">Horses</h1>
+      <section class="mt-8">
+        <h2 id="label">James</h2>
       </section>
+
+      <!-- Slideshow Pics -->
       <section id="slideShow">
-        <div class="w-[20rem] mt-5" id="slide1">
+        <div class="w[15rem] md:w-[20rem] mt-5" id="slide1">
           <img src="brown1.jpg" alt="Brown horse with a mountain background" />
         </div>
-        <div class="w-[20rem] mt-5 hidden" id="slide2">
+        <div class="w[15rem] md:w-[20rem] mt-5 hidden" id="slide2">
           <img src="brown2.jpg" alt="Brown horse standing in tall grass" />
         </div>
-        <div class="w-[20rem] mt-5 hidden" id="slide3">
+        <div class="w[15rem] md:w-[20rem] mt-5 hidden" id="slide3">
           <img src="grey.jpg" alt="grey horse" />
         </div>
-        <div class="w-[20rem] mt-5 hidden" id="slide3">
+        <div class="w[15rem] md:w-[20rem] mt-5 hidden" id="slide4">
           <img src="white.jpg" alt="white horse" />
         </div>
+        <div class="w[15rem] md:w-[20rem] mt-5 hidden" id="slide5">
+          <img src="poney.jpg" alt="ponies" />
+        </div>
       </section>
-      <section class="flex gap-10">
+
+      <!-- Buttons -->
+      <section class="flex gap-4 md:gap-10">
+        <button
+          class="bg-slate-400 mt-3 text-white px-2 rounded hidden"
+          id="prev"
+        >
+          Prev
+        </button>
         <button class="bg-blue-400 mt-3 text-white px-2 rounded" id="btn1">
           1
         </button>
-        <button class="bg-blue-400 mt-3 text-white px-2 rounded" id="btn2">2</button>
-        <button class="bg-blue-400 mt-3 text-white px-2 rounded" id="btn3">3</button>
-        <button class="bg-blue-400 mt-3 text-white px-2 rounded" id="btn4">4</button>
+        <button class="bg-blue-400 mt-3 text-white px-2 rounded" id="btn2">
+          2
+        </button>
+        <button class="bg-blue-400 mt-3 text-white px-2 rounded" id="btn3">
+          3
+        </button>
+        <button
+          class="bg-blue-400 mt-3 text-white px-2 rounded hidden"
+          id="btn4"
+        >
+          4
+        </button>
+        <button
+          class="bg-blue-400 mt-3 text-white px-2 rounded hidden"
+          id="btn5"
+        >
+          5
+        </button>
+        <button class="bg-slate-400 mt-3 text-white px-2 rounded" id="next">
+          Next
+        </button>
       </section>
     </main>
 
